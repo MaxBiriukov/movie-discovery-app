@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f0f1a;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 54px;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #a78bfa, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #8888aa;
+    margin-bottom: 30px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+select,
+button {
+    padding: 12px 18px;
+    font-size: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+select {
+    background-color: #1a1a2e;
+    color: #e8e8f0;
+}
+
+button {
+    background-color: #1a1a2e;
+    color: #e8e8f0;
+}
+
+button:hover {
+    background-color: #7c6ff7;
+    color: #fff;
+    border-color: #7c6ff7;
+}
+
+#message {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #8888aa;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.movie-card {
+    background: #16213e;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    border-top: 3px solid #7c6ff7;
+    color: #e8e8f0;
+}
+
+.movie-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 24px;
+    color: #e8e8f0;
+}
+
+.movie-card .genre {
+    font-weight: bold;
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.movie-card p {
+    color: #8888aa;
+    line-height: 1.4;
+}
+
+.surprise-box {
+    max-width: 500px;
+    margin: 0 auto 25px;
+    padding: 18px;
+    background-color: #1a1a2e;
+    border: 1px solid rgba(124, 111, 247, 0.4);
+    border-radius: 12px;
+    color: #e8e8f0;
+}
+
+.hidden {
+    display: none;
+}

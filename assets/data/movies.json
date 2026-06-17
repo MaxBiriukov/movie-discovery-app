@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Inception",
+    "genre": "Action",
+    "description": "A skilled thief enters dreams to steal valuable secrets from the subconscious."
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "genre": "Action",
+    "description": "In a desert wasteland, survivors fight for freedom in a high-speed chase."
+  },
+  {
+    "title": "Superbad",
+    "genre": "Comedy",
+    "description": "Two best friends try to enjoy one unforgettable night before graduation."
+  },
+  {
+    "title": "The Mask",
+    "genre": "Comedy",
+    "description": "A shy man discovers a magical mask that transforms him into a wild entertainer."
+  },
+  {
+    "title": "The Conjuring",
+    "genre": "Horror",
+    "description": "Paranormal investigators help a family experiencing terrifying events."
+  },
+  {
+    "title": "A Quiet Place",
+    "genre": "Horror",
+    "description": "A family must live in silence to survive creatures that hunt by sound."
+  },
+  {
+    "title": "Interstellar",
+    "genre": "Drama",
+    "description": "A team of explorers travels through space to save humanity."
+  },
+  {
+    "title": "The Pursuit of Happyness",
+    "genre": "Drama",
+    "description": "A struggling father works hard to build a better future for his son."
+  },
+  {
+    "title": "Bloodhounds",
+    "genre": "Drama",
+    "description": "A young boxer enters the criminal underworld to protect his family and friends."
+  },
+  {
+    "title": "Power",
+    "genre": "Crime",
+    "description": "A successful and well-liked nightclub owner leads a double life in New York City."
+  },
+  {
+    "title": "Snowfall",
+    "genre": "Crime",
+    "description": "A crime drama following Franklin Saint as he navigates the drug trade in 1980s Los Angeles."
+  },
+  {
+    "title": "Breaking Bad",
+    "genre": "Crime",
+    "description": "A high school chemistry teacher turns to crime to provide for his family."
+  }
+]

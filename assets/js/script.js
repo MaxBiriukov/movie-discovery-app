@@ -1,0 +1,104 @@
+let allMovies = [];
+
+const message = document.getElementById("message");
+const moviesContainer = document.getElementById("movies");
+const genreSelect = document.getElementById("genre");
+const surpriseBox = document.getElementById("surpriseBox");
+
+document.getElementById("loadBtn").addEventListener("click", loadMovies);
+document.getElementById("surpriseBtn").addEventListener("click", surpriseMovie);
+genreSelect.addEventListener("change", filterMovies);
+
+async function loadMovies() {
+  try {
+    message.textContent = "Loading...";
+    surpriseBox.classList.add("hidden");
+    moviesContainer.innerHTML = "";
+
+    const response = await fetch("assets/data/movies.json");
+
+    if (!response.ok) {
+      throw new Error("Could not load movies.");
+    }
+
+    allMovies = await response.json();
+    showMovies(allMovies);
+    message.textContent = "Movies loaded successfully!";
+  } catch (error) {
+    message.textContent = "There was a problem loading movies.";
+    console.error(error);
+  }
+}
+
+function showMovies(movies) {
+  moviesContainer.innerHTML = "";
+
+  if (movies.length === 0) {
+    moviesContainer.innerHTML = `<p>No movies found for this category.</p>`;
+    return;
+  }
+
+  movies.forEach(movie => {
+    const card = document.createElement("div");
+    card.className = "movie-card";
+
+    card.innerHTML = `
+      <h3>${movie.title}</h3>
+      <p class="genre">Genre: ${movie.genre}</p>
+      <p>${movie.description}</p>
+    `;
+
+    moviesContainer.appendChild(card);
+  });
+}
+
+function filterMovies() {
+  if (allMovies.length === 0) {
+    message.textContent = "Please load movies first.";
+    return;
+  }
+
+  const selectedGenre = genreSelect.value;
+
+  if (selectedGenre === "all") {
+    showMovies(allMovies);
+    message.textContent = "Showing all movies.";
+    return;
+  }
+
+  const filteredMovies = allMovies.filter(movie => movie.genre === selectedGenre);
+  showMovies(filteredMovies);
+  message.textContent = `Showing ${selectedGenre} movies.`;
+}
+
+function surpriseMovie() {
+  if (allMovies.length === 0) {
+    message.textContent = "Please load movies first.";
+    return;
+  }
+
+  const selectedGenre = genreSelect.value;
+  let movieList = allMovies;
+
+  if (selectedGenre !== "all") {
+    movieList = allMovies.filter(movie => movie.genre === selectedGenre);
+  }
+
+  if (movieList.length === 0) {
+    message.textContent = "No movies found for this category.";
+    surpriseBox.classList.add("hidden");
+    return;
+  }
+
+  const randomIndex = Math.floor(Math.random() * movieList.length);
+  const movie = movieList[randomIndex];
+
+  surpriseBox.innerHTML = `
+    <h2>Surprise Pick</h2>
+    <p><strong>${movie.title}</strong></p>
+    <p>${movie.description}</p>
+  `;
+
+  surpriseBox.classList.remove("hidden");
+  message.textContent = "Movie selected for you!";
+}

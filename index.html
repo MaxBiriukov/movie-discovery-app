@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive movie discovery app that lets users filter movies
+   by genre and get random recommendations.">
+  <title>Movie Discovery App</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Movie Discovery App</h1>
+    <p class="subtitle">Filter movies by genre or get a random recommendation.</p>
+
+    <div class="controls">
+      <select id="genre" aria-label="Filter movies by genre">
+        <option value="all">All Genres</option>
+        <option value="Action">Action</option>
+        <option value="Comedy">Comedy</option>
+        <option value="Horror">Horror</option>
+        <option value="Drama">Drama</option>
+        <option value="Crime">Crime</option>
+      </select>
+
+      <button id="loadBtn">Load Movies</button>
+      <button id="surpriseBtn">Surprise Me</button>
+    </div>
+
+    <p id="message">Please load movies first.</p>
+
+    <div id="surpriseBox" class="surprise-box hidden"></div>
+
+    <div id="movies" class="movies-grid"></div>
+  </div>
+
+</body>
+</html>
