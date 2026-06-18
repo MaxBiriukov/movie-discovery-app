@@ -1,115 +1,172 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #0f0f1a;
-    margin: 0;
-    padding: 30px 20px;
+/* ===============================
+   1. Design Tokens
+   =============================== */
+
+:root {
+  --color-background: #0f0f1a;
+  --color-surface: #1a1a2e;
+  --color-card: #16213e;
+  --color-text: #e8e8f0;
+  --color-muted: #8888aa;
+
+  --color-primary: #7c6ff7;
+  --color-primary-light: #a78bfa;
+  --color-secondary: #f472b6;
+
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-primary-border: rgba(124, 111, 247, 0.4);
+
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.4);
+
+  --max-width: 1100px;
 }
 
+/* ===============================
+   2. Base Styles
+   =============================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px 20px;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+/* ===============================
+   3. Layout
+   =============================== */
+
 .container {
-    max-width: 1100px;
-    margin: 0 auto;
-    text-align: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
 }
 
 h1 {
-    font-size: 54px;
-    margin-bottom: 10px;
-    background: linear-gradient(135deg, #a78bfa, #f472b6);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+  margin-bottom: 10px;
+  font-size: 54px;
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-light),
+    var(--color-secondary)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .subtitle {
-    font-size: 18px;
-    color: #8888aa;
-    margin-bottom: 30px;
+  margin-bottom: 30px;
+  color: var(--color-muted);
+  font-size: 18px;
 }
 
+/* ===============================
+   4. Controls
+   =============================== */
+
 .controls {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-bottom: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
 }
 
 select,
 button {
-    padding: 12px 18px;
-    font-size: 16px;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 10px;
-    cursor: pointer;
+  padding: 12px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
 }
 
 select {
-    background-color: #1a1a2e;
-    color: #e8e8f0;
+  background-color: var(--color-surface);
+  color: var(--color-text);
 }
 
 button {
-    background-color: #1a1a2e;
-    color: #e8e8f0;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 button:hover {
-    background-color: #7c6ff7;
-    color: #fff;
-    border-color: #7c6ff7;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
 }
+
+/* ===============================
+   5. Status Message
+   =============================== */
 
 #message {
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 25px;
-    color: #8888aa;
+  margin-bottom: 25px;
+  color: var(--color-muted);
+  font-size: 18px;
+  font-weight: bold;
 }
 
+/* ===============================
+   6. Movie Grid and Cards
+   =============================== */
+
 .movies-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
 }
 
 .movie-card {
-    background: #16213e;
-    border-radius: 14px;
-    padding: 20px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
-    text-align: center;
-    border-top: 3px solid #7c6ff7;
-    color: #e8e8f0;
+  padding: 20px;
+  background-color: var(--color-card);
+  border-top: 3px solid var(--color-primary);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+  color: var(--color-text);
+  text-align: center;
 }
 
 .movie-card h3 {
-    margin-top: 0;
-    margin-bottom: 10px;
-    font-size: 24px;
-    color: #e8e8f0;
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: var(--color-text);
+  font-size: 24px;
 }
 
 .movie-card .genre {
-    font-weight: bold;
-    color: #a78bfa;
-    margin-bottom: 10px;
+  margin-bottom: 10px;
+  color: var(--color-primary-light);
+  font-weight: bold;
 }
 
 .movie-card p {
-    color: #8888aa;
-    line-height: 1.4;
+  color: var(--color-muted);
+  line-height: 1.4;
 }
 
+/* ===============================
+   7. Surprise Box
+   =============================== */
+
 .surprise-box {
-    max-width: 500px;
-    margin: 0 auto 25px;
-    padding: 18px;
-    background-color: #1a1a2e;
-    border: 1px solid rgba(124, 111, 247, 0.4);
-    border-radius: 12px;
-    color: #e8e8f0;
+  max-width: 500px;
+  margin: 0 auto 25px;
+  padding: 18px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-primary-border);
+  border-radius: 12px;
+  color: var(--color-text);
 }
 
 .hidden {
-    display: none;
+  display: none;
 }
