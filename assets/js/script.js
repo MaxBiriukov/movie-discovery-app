@@ -43,7 +43,11 @@ function renderWatchlist() {
   watchlistContainer.innerHTML = "";
 
   if (watchlist.length === 0) {
-    watchlistContainer.innerHTML = `<p class="watchlist-empty">No movies saved yet.</p>`;
+    const emptyMessage = document.createElement("p");
+    emptyMessage.className = "watchlist-empty";
+    emptyMessage.textContent = "No movies saved yet.";
+
+    watchlistContainer.appendChild(emptyMessage);
     return;
   }
 
@@ -51,19 +55,29 @@ function renderWatchlist() {
     const item = document.createElement("div");
     item.className = "watchlist-item";
 
-    item.innerHTML = `
-      <div class="watchlist-movie-info">
-        <strong>${movie.title}</strong>
-        <span>${movie.genre}</span>
-      </div>
-      <button class="remove-watchlist-button" type="button">Remove</button>
-    `;
+    const movieInfo = document.createElement("div");
+    movieInfo.className = "watchlist-movie-info";
 
-    const removeButton = item.querySelector(".remove-watchlist-button");
+    const title = document.createElement("strong");
+    title.textContent = movie.title;
+
+    const genre = document.createElement("span");
+    genre.textContent = movie.genre;
+
+    const removeButton = document.createElement("button");
+    removeButton.className = "remove-watchlist-button";
+    removeButton.type = "button";
+    removeButton.textContent = "Remove";
 
     removeButton.addEventListener("click", () => {
       removeFromWatchlist(movie.title);
     });
+
+    movieInfo.appendChild(title);
+    movieInfo.appendChild(genre);
+
+    item.appendChild(movieInfo);
+    item.appendChild(removeButton);
 
     watchlistContainer.appendChild(item);
   });
@@ -138,7 +152,11 @@ function showMovies(movies) {
   moviesContainer.innerHTML = "";
 
   if (movies.length === 0) {
-    moviesContainer.innerHTML = `<p>No movies found for this category.</p>`;
+    const emptyMessage = document.createElement("p");
+    emptyMessage.className = "empty-state";
+    emptyMessage.textContent = "No movies found.";
+
+    moviesContainer.appendChild(emptyMessage);
     return;
   }
 
@@ -146,20 +164,27 @@ function showMovies(movies) {
     const card = document.createElement("div");
     card.className = "movie-card";
 
+    const title = document.createElement("h3");
+    title.textContent = movie.title;
+
+    const genre = document.createElement("p");
+    genre.className = "genre";
+    genre.textContent = `Genre: ${movie.genre}`;
+
+    const description = document.createElement("p");
+    description.textContent = movie.description;
+
+    const cardActions = document.createElement("div");
+    cardActions.className = "card-actions";
+
+    const watchlistButton = document.createElement("button");
+    watchlistButton.className = "watchlist-button";
+    watchlistButton.type = "button";
+
     const isSaved = isMovieInWatchlist(movie.title);
 
-    card.innerHTML = `
-      <h3>${movie.title}</h3>
-      <p class="genre">Genre: ${movie.genre}</p>
-      <p>${movie.description}</p>
-      <div class="card-actions">
-        <button class="watchlist-button" type="button" ${isSaved ? "disabled" : ""}>
-          ${isSaved ? "Saved" : "Add to Watchlist"}
-        </button>
-      </div>
-    `;
-
-    const watchlistButton = card.querySelector(".watchlist-button");
+    watchlistButton.textContent = isSaved ? "Saved" : "Add to Watchlist";
+    watchlistButton.disabled = isSaved;
 
     if (!isSaved) {
       watchlistButton.addEventListener("click", () => {
@@ -167,11 +192,14 @@ function showMovies(movies) {
       });
     }
 
-    watchlistButton.addEventListener("click", () => {
-      addToWatchlist(movie.title);
-});
+    cardActions.appendChild(watchlistButton);
 
-moviesContainer.appendChild(card);
+    card.appendChild(title);
+    card.appendChild(genre);
+    card.appendChild(description);
+    card.appendChild(cardActions);
+
+    moviesContainer.appendChild(card);
   });
 }
 
@@ -232,11 +260,22 @@ function surpriseMovie() {
   const randomIndex = Math.floor(Math.random() * movieList.length);
   const movie = movieList[randomIndex];
 
-  surpriseBox.innerHTML = `
-    <h2>Surprise Pick</h2>
-    <p><strong>${movie.title}</strong></p>
-    <p>${movie.description}</p>
-  `;
+  surpriseBox.innerHTML = "";
+
+  const heading = document.createElement("h2");
+  heading.textContent = "Surprise Pick";
+
+  const titleParagraph = document.createElement("p");
+  const titleStrong = document.createElement("strong");
+  titleStrong.textContent = movie.title;
+  titleParagraph.appendChild(titleStrong);
+
+  const description = document.createElement("p");
+  description.textContent = movie.description;
+
+  surpriseBox.appendChild(heading);
+  surpriseBox.appendChild(titleParagraph);
+  surpriseBox.appendChild(description);
 
   surpriseBox.classList.remove("hidden");
   message.textContent = "Movie selected for you!";
