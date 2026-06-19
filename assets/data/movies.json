@@ -14,6 +14,27 @@
     "description": "In a desert wasteland, survivors fight for freedom in a high-speed chase."
   },
   {
+    "title": "John Wick",
+    "genre": "Action",
+    "year": 2014,
+    "type": "Movie",
+    "description": "A retired hitman is pulled back into a dangerous world after a personal loss."
+  },
+  {
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "type": "Movie",
+    "description": "A masked hero faces a criminal mastermind who brings chaos to Gotham City."
+  },
+  {
+    "title": "Project Hail Mary",
+    "genre": "Sci-Fi",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A science teacher wakes up on a space mission that could decide humanity's future."
+  },
+  {
     "title": "Superbad",
     "genre": "Comedy",
     "year": 2007,
@@ -26,6 +47,27 @@
     "year": 1994,
     "type": "Movie",
     "description": "A shy man discovers a magical mask that transforms him into a wild entertainer."
+  },
+  {
+    "title": "The Devil Wears Prada 2",
+    "genre": "Comedy",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A fashion-world sequel following powerful personalities, ambition, and workplace pressure."
+  },
+  {
+    "title": "Scary Movie",
+    "genre": "Comedy",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A horror-comedy reboot built around parody, absurd situations, and genre jokes."
+  },
+  {
+    "title": "Toy Story 5",
+    "genre": "Comedy",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A new animated adventure following familiar toys as they face a modern challenge."
   },
   {
     "title": "The Conjuring",
@@ -42,6 +84,27 @@
     "description": "A family must live in silence to survive creatures that hunt by sound."
   },
   {
+    "title": "Get Out",
+    "genre": "Horror",
+    "year": 2017,
+    "type": "Movie",
+    "description": "A young man visits his girlfriend's family and discovers something deeply disturbing."
+  },
+  {
+    "title": "Return to Silent Hill",
+    "genre": "Horror",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A man returns to a mysterious town connected to fear, memory, and nightmare."
+  },
+  {
+    "title": "28 Years Later: The Bone Temple",
+    "genre": "Horror",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A post-apocalyptic horror story set in a world still shaped by a deadly outbreak."
+  },
+  {
     "title": "Interstellar",
     "genre": "Drama",
     "year": 2014,
@@ -54,6 +117,27 @@
     "year": 2006,
     "type": "Movie",
     "description": "A struggling father works hard to build a better future for his son."
+  },
+  {
+    "title": "Forrest Gump",
+    "genre": "Drama",
+    "year": 1994,
+    "type": "Movie",
+    "description": "A kind-hearted man experiences major moments in American life through an unusual journey."
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "type": "Movie",
+    "description": "Two prisoners build a lasting friendship while searching for hope behind bars."
+  },
+  {
+    "title": "Wuthering Heights",
+    "genre": "Drama",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A new adaptation of a classic story about obsession, love, and emotional conflict."
   },
   {
     "title": "Bloodhounds",
@@ -82,5 +166,47 @@
     "year": 2008,
     "type": "Series",
     "description": "A high school chemistry teacher turns to crime to provide for his family."
+  },
+  {
+    "title": "The Godfather",
+    "genre": "Crime",
+    "year": 1972,
+    "type": "Movie",
+    "description": "A powerful crime family struggles with loyalty, leadership, and violence."
+  },
+  {
+    "title": "Crime 101",
+    "genre": "Crime",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A crime thriller centered on high-stakes robbery, investigation, and moral pressure."
+  },
+  {
+    "title": "The Matrix",
+    "genre": "Sci-Fi",
+    "year": 1999,
+    "type": "Movie",
+    "description": "A hacker discovers that reality may not be what it seems."
+  },
+  {
+    "title": "Blade Runner 2049",
+    "genre": "Sci-Fi",
+    "year": 2017,
+    "type": "Movie",
+    "description": "A young officer uncovers a secret that could change the future of society."
+  },
+  {
+    "title": "Dune",
+    "genre": "Sci-Fi",
+    "year": 2021,
+    "type": "Movie",
+    "description": "A young nobleman becomes involved in a conflict over a dangerous desert planet."
+  },
+  {
+    "title": "Stranger Things",
+    "genre": "Sci-Fi",
+    "year": 2016,
+    "type": "Series",
+    "description": "A group of friends faces supernatural events connected to secret experiments and another dimension."
   }
 ]
