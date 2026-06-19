@@ -68,12 +68,7 @@ function showMovies(movies) {
   });
 }
 
-function filterMovies() {
-  if (allMovies.length === 0) {
-    message.textContent = "Movies are still loading. Please try again.";
-    return;
-  }
-
+function getFilteredMovies() {
   const selectedGenre = genreSelect.value;
   const searchQuery = searchInput.value.trim().toLowerCase();
 
@@ -89,15 +84,25 @@ function filterMovies() {
     );
   }
 
+  return filteredMovies;
+}
+
+function filterMovies() {
+  if (allMovies.length === 0) {
+    message.textContent = "Movies are still loading. Please try again.";
+    return;
+  }
+
+  const filteredMovies = getFilteredMovies();
+
   showMovies(filteredMovies);
 
   if (filteredMovies.length === 0) {
     message.textContent = "No movies found. Try another search or genre.";
-  } else if (selectedGenre === "all" && searchQuery === "") {
+  } else if (genreSelect.value === "all" && searchInput.value.trim() === "") {
     message.textContent = "Showing all movies.";
   } else {
-    message.textContent = `Showing ${filteredMovies.length}
-     matching movie${filteredMovies.length === 1 ? "" : "s"}.`;
+    message.textContent = `Showing ${filteredMovies.length} matching movie${filteredMovies.length === 1 ? "" : "s"}.`;
   }
 
   surpriseBox.classList.add("hidden");
@@ -105,26 +110,14 @@ function filterMovies() {
 
 function surpriseMovie() {
   if (allMovies.length === 0) {
-    message.textContent = "Please load movies first.";
+    message.textContent = "Movies are still loading. Please try again.";
     return;
   }
 
-  const selectedGenre = genreSelect.value;
-  const searchQuery = searchInput.value.trim().toLowerCase();
-
-  let movieList = allMovies;
-
-  if (selectedGenre !== "all") {
-    movieList = allMovies.filter(movie => movie.genre === selectedGenre);
-  }
-
-  if (searchQuery !== "") {
-  movieList = movieList.filter(movie =>
-    movie.title.toLowerCase().includes(searchQuery));
-  }
+  const movieList = getFilteredMovies();
 
   if (movieList.length === 0) {
-    message.textContent = "No movies found for this category.";
+    message.textContent = "No movies found for the current filters.";
     surpriseBox.classList.add("hidden");
     return;
   }
