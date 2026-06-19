@@ -143,6 +143,9 @@ button:focus-visible {
 }
 
 .movie-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   padding: 20px;
   background-color: var(--color-card);
   border-top: 3px solid var(--color-primary);
@@ -171,7 +174,8 @@ button:focus-visible {
 }
 
 .card-actions {
-  margin-top: 16px;
+  margin-top: auto;
+  padding-top: 16px;
 }
 
 .watchlist-button {
