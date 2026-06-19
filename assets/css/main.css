@@ -78,23 +78,33 @@ h1 {
   margin-bottom: 25px;
 }
 
+input,
 select,
 button {
   padding: 12px 18px;
   border: 1px solid var(--color-border);
   border-radius: 10px;
   font-size: 16px;
-  cursor: pointer;
 }
 
+input,
 select {
   background-color: var(--color-surface);
   color: var(--color-text);
 }
 
+input {
+  min-width: 220px;
+}
+
+input::placeholder {
+  color: var(--color-muted);
+}
+
 button {
   background-color: var(--color-surface);
   color: var(--color-text);
+  cursor: pointer;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
