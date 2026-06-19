@@ -28,11 +28,46 @@
     "description": "A masked hero faces a criminal mastermind who brings chaos to Gotham City."
   },
   {
-    "title": "Project Hail Mary",
-    "genre": "Sci-Fi",
+    "title": "Gladiator",
+    "genre": "Action",
+    "year": 2000,
+    "type": "Movie",
+    "description": "A betrayed Roman general becomes a fighter and seeks justice in the arena."
+  },
+  {
+    "title": "Top Gun: Maverick",
+    "genre": "Action",
+    "year": 2022,
+    "type": "Movie",
+    "description": "An experienced pilot trains a new generation for a dangerous mission."
+  },
+  {
+    "title": "Spider-Man: Brand New Day",
+    "genre": "Action",
     "year": 2026,
     "type": "Movie",
-    "description": "A science teacher wakes up on a space mission that could decide humanity's future."
+    "description": "A new Spider-Man story following Peter Parker as he faces fresh threats and responsibilities."
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "genre": "Action",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A major superhero team-up built around a world-threatening conflict."
+  },
+  {
+    "title": "The Mandalorian and Grogu",
+    "genre": "Action",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A space adventure following a lone warrior and his young companion."
+  },
+  {
+    "title": "Mission: Impossible - Fallout",
+    "genre": "Action",
+    "year": 2018,
+    "type": "Movie",
+    "description": "A secret agent races against time after a dangerous mission goes wrong."
   },
   {
     "title": "Superbad",
@@ -70,6 +105,41 @@
     "description": "A new animated adventure following familiar toys as they face a modern challenge."
   },
   {
+    "title": "The Grand Budapest Hotel",
+    "genre": "Comedy",
+    "year": 2014,
+    "type": "Movie",
+    "description": "A hotel concierge and his young lobby boy become involved in a strange criminal case."
+  },
+  {
+    "title": "Home Alone",
+    "genre": "Comedy",
+    "year": 1990,
+    "type": "Movie",
+    "description": "A young boy accidentally left at home protects his house from two burglars."
+  },
+  {
+    "title": "The Hangover",
+    "genre": "Comedy",
+    "year": 2009,
+    "type": "Movie",
+    "description": "Friends wake up after a wild night in Las Vegas and try to find their missing groom."
+  },
+  {
+    "title": "Shrek",
+    "genre": "Comedy",
+    "year": 2001,
+    "type": "Movie",
+    "description": "An ogre goes on a fairy-tale adventure that challenges what happily ever after means."
+  },
+  {
+    "title": "Back to the Future",
+    "genre": "Comedy",
+    "year": 1985,
+    "type": "Movie",
+    "description": "A teenager travels through time and accidentally changes his parents' future."
+  },
+  {
     "title": "The Conjuring",
     "genre": "Horror",
     "year": 2013,
@@ -103,6 +173,41 @@
     "year": 2026,
     "type": "Movie",
     "description": "A post-apocalyptic horror story set in a world still shaped by a deadly outbreak."
+  },
+  {
+    "title": "Hereditary",
+    "genre": "Horror",
+    "year": 2018,
+    "type": "Movie",
+    "description": "A grieving family uncovers disturbing secrets after a tragic loss."
+  },
+  {
+    "title": "Scream",
+    "genre": "Horror",
+    "year": 1996,
+    "type": "Movie",
+    "description": "A masked killer terrorizes teenagers while playing with horror movie rules."
+  },
+  {
+    "title": "The Shining",
+    "genre": "Horror",
+    "year": 1980,
+    "type": "Movie",
+    "description": "A family caretaker slowly loses control inside an isolated hotel."
+  },
+  {
+    "title": "It",
+    "genre": "Horror",
+    "year": 2017,
+    "type": "Movie",
+    "description": "A group of kids faces an ancient evil that takes the form of their fears."
+  },
+  {
+    "title": "Alien",
+    "genre": "Horror",
+    "year": 1979,
+    "type": "Movie",
+    "description": "A spaceship crew encounters a deadly creature after answering a mysterious signal."
   },
   {
     "title": "Interstellar",
@@ -147,6 +252,34 @@
     "description": "A young boxer enters the criminal underworld to protect his family and friends."
   },
   {
+    "title": "Oppenheimer",
+    "genre": "Drama",
+    "year": 2023,
+    "type": "Movie",
+    "description": "A scientist leads a historic project and faces the consequences of his work."
+  },
+  {
+    "title": "The Social Network",
+    "genre": "Drama",
+    "year": 2010,
+    "type": "Movie",
+    "description": "A young programmer builds a social platform while friendships and ambitions collide."
+  },
+  {
+    "title": "Whiplash",
+    "genre": "Drama",
+    "year": 2014,
+    "type": "Movie",
+    "description": "A young drummer pushes himself under the pressure of an intense music instructor."
+  },
+  {
+    "title": "Parasite",
+    "genre": "Drama",
+    "year": 2019,
+    "type": "Movie",
+    "description": "A poor family becomes involved with a wealthy household in a tense social thriller."
+  },
+  {
     "title": "Power",
     "genre": "Crime",
     "year": 2014,
@@ -182,6 +315,41 @@
     "description": "A crime thriller centered on high-stakes robbery, investigation, and moral pressure."
   },
   {
+    "title": "Pulp Fiction",
+    "genre": "Crime",
+    "year": 1994,
+    "type": "Movie",
+    "description": "Connected crime stories unfold through dark humor, violence, and unexpected choices."
+  },
+  {
+    "title": "Goodfellas",
+    "genre": "Crime",
+    "year": 1990,
+    "type": "Movie",
+    "description": "A man rises through the criminal world and faces the cost of that lifestyle."
+  },
+  {
+    "title": "The Departed",
+    "genre": "Crime",
+    "year": 2006,
+    "type": "Movie",
+    "description": "An undercover officer and a criminal informant try to expose each other."
+  },
+  {
+    "title": "Better Call Saul",
+    "genre": "Crime",
+    "year": 2015,
+    "type": "Series",
+    "description": "A struggling lawyer transforms while becoming tied to a dangerous criminal world."
+  },
+  {
+    "title": "Peaky Blinders",
+    "genre": "Crime",
+    "year": 2013,
+    "type": "Series",
+    "description": "A crime family builds power in post-war Birmingham through ambition and violence."
+  },
+  {
     "title": "The Matrix",
     "genre": "Sci-Fi",
     "year": 1999,
@@ -208,5 +376,47 @@
     "year": 2016,
     "type": "Series",
     "description": "A group of friends faces supernatural events connected to secret experiments and another dimension."
+  },
+  {
+    "title": "Project Hail Mary",
+    "genre": "Sci-Fi",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A science teacher wakes up on a space mission that could decide humanity's future."
+  },
+  {
+    "title": "Dune: Part Three",
+    "genre": "Sci-Fi",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A continuation of the desert planet saga focused on power, prophecy, and conflict."
+  },
+  {
+    "title": "Avatar",
+    "genre": "Sci-Fi",
+    "year": 2009,
+    "type": "Movie",
+    "description": "A former marine becomes connected to an alien world and its native people."
+  },
+  {
+    "title": "Arrival",
+    "genre": "Sci-Fi",
+    "year": 2016,
+    "type": "Movie",
+    "description": "A linguist works to communicate with mysterious visitors from beyond Earth."
+  },
+  {
+    "title": "The Martian",
+    "genre": "Sci-Fi",
+    "year": 2015,
+    "type": "Movie",
+    "description": "An astronaut stranded on Mars uses science and determination to survive."
+  },
+  {
+    "title": "Black Mirror",
+    "genre": "Sci-Fi",
+    "year": 2011,
+    "type": "Series",
+    "description": "An anthology series exploring technology, society, and unsettling possible futures."
   }
 ]
