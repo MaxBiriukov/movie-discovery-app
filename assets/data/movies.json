@@ -2,61 +2,85 @@
   {
     "title": "Inception",
     "genre": "Action",
+    "year": 2010,
+    "type": "Movie",
     "description": "A skilled thief enters dreams to steal valuable secrets from the subconscious."
   },
   {
     "title": "Mad Max: Fury Road",
     "genre": "Action",
+    "year": 2015,
+    "type": "Movie",
     "description": "In a desert wasteland, survivors fight for freedom in a high-speed chase."
   },
   {
     "title": "Superbad",
     "genre": "Comedy",
+    "year": 2007,
+    "type": "Movie",
     "description": "Two best friends try to enjoy one unforgettable night before graduation."
   },
   {
     "title": "The Mask",
     "genre": "Comedy",
+    "year": 1994,
+    "type": "Movie",
     "description": "A shy man discovers a magical mask that transforms him into a wild entertainer."
   },
   {
     "title": "The Conjuring",
     "genre": "Horror",
+    "year": 2013,
+    "type": "Movie",
     "description": "Paranormal investigators help a family experiencing terrifying events."
   },
   {
     "title": "A Quiet Place",
     "genre": "Horror",
+    "year": 2018,
+    "type": "Movie",
     "description": "A family must live in silence to survive creatures that hunt by sound."
   },
   {
     "title": "Interstellar",
     "genre": "Drama",
+    "year": 2014,
+    "type": "Movie",
     "description": "A team of explorers travels through space to save humanity."
   },
   {
     "title": "The Pursuit of Happyness",
     "genre": "Drama",
+    "year": 2006,
+    "type": "Movie",
     "description": "A struggling father works hard to build a better future for his son."
   },
   {
     "title": "Bloodhounds",
     "genre": "Drama",
+    "year": 2023,
+    "type": "Series",
     "description": "A young boxer enters the criminal underworld to protect his family and friends."
   },
   {
     "title": "Power",
     "genre": "Crime",
+    "year": 2014,
+    "type": "Series",
     "description": "A successful and well-liked nightclub owner leads a double life in New York City."
   },
   {
     "title": "Snowfall",
     "genre": "Crime",
+    "year": 2017,
+    "type": "Series",
     "description": "A crime drama following Franklin Saint as he navigates the drug trade in 1980s Los Angeles."
   },
   {
     "title": "Breaking Bad",
     "genre": "Crime",
+    "year": 2008,
+    "type": "Series",
     "description": "A high school chemistry teacher turns to crime to provide for his family."
   }
 ]

@@ -167,6 +167,10 @@ function showMovies(movies) {
     const title = document.createElement("h3");
     title.textContent = movie.title;
 
+    const metadata = document.createElement("p");
+    metadata.className = "movie-meta";
+    metadata.textContent = `${movie.year} • ${movie.type}`;
+
     const genre = document.createElement("p");
     genre.className = "genre";
     genre.textContent = `Genre: ${movie.genre}`;
@@ -195,6 +199,7 @@ function showMovies(movies) {
     cardActions.appendChild(watchlistButton);
 
     card.appendChild(title);
+    card.appendChild(metadata);
     card.appendChild(genre);
     card.appendChild(description);
     card.appendChild(cardActions);

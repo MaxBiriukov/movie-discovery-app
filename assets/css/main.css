@@ -168,6 +168,13 @@ button:focus-visible {
   font-weight: bold;
 }
 
+.movie-meta {
+  margin: 0 0 12px;
+  color: var(--color-muted);
+  font-size: 15px;
+  font-weight: 600;
+}
+
 .movie-card p {
   color: var(--color-muted);
   line-height: 1.4;
