@@ -1,16 +1,60 @@
 let allMovies = [];
 
+let watchlist = [];
+
+const WATCHLIST_STORAGE_KEY = "movieDiscoveryWatchlist";
+
 const message = document.getElementById("message");
 const moviesContainer = document.getElementById("movies");
 const genreSelect = document.getElementById("genre");
 const surpriseBox = document.getElementById("surpriseBox");
 const searchInput = document.getElementById("searchInput");
+const watchlistContainer = document.getElementById("watchlist");
 
 document.getElementById("showAllBtn").addEventListener("click", showAllMovies);
 document.getElementById("surpriseBtn").addEventListener("click", surpriseMovie);
 genreSelect.addEventListener("change", filterMovies);
 searchInput.addEventListener("input", filterMovies);
-document.addEventListener("DOMContentLoaded", loadMovies);
+document.addEventListener("DOMContentLoaded", initializeApp);
+
+function initializeApp() {
+  loadWatchlist();
+  renderWatchlist();
+  loadMovies();
+}
+
+function loadWatchlist() {
+  const savedWatchlist = localStorage.getItem(WATCHLIST_STORAGE_KEY);
+
+  if (savedWatchlist) {
+    watchlist = JSON.parse(savedWatchlist);
+  }
+}
+
+function saveWatchlist() {
+  localStorage.setItem(WATCHLIST_STORAGE_KEY, JSON.stringify(watchlist));
+}
+
+function renderWatchlist() {
+  watchlistContainer.innerHTML = "";
+
+  if (watchlist.length === 0) {
+    watchlistContainer.innerHTML = `<p class="watchlist-empty">No movies saved yet.</p>`;
+    return;
+  }
+
+  watchlist.forEach(movie => {
+    const item = document.createElement("div");
+    item.className = "watchlist-item";
+
+    item.innerHTML = `
+      <span>${movie.title}</span>
+      <span>${movie.genre}</span>
+    `;
+
+    watchlistContainer.appendChild(item);
+  });
+}
 
 async function loadMovies() {
   try {

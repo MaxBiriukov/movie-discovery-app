@@ -213,3 +213,18 @@ button:hover {
   color: var(--color-muted);
   font-style: italic;
 }
+
+.watchlist-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background-color: var(--color-card);
+  border-radius: 10px;
+  color: var(--color-text);
+}
+
+.watchlist-item span:last-child {
+  color: var(--color-primary-light);
+  font-size: 14px;
+}
