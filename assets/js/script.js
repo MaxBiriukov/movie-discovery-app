@@ -8,6 +8,7 @@ const message = document.getElementById("message");
 const moviesContainer = document.getElementById("movies");
 const genreSelect = document.getElementById("genre");
 const typeFilter = document.getElementById("typeFilter");
+const yearFilter = document.getElementById("yearFilter");
 const surpriseBox = document.getElementById("surpriseBox");
 const searchInput = document.getElementById("searchInput");
 const watchlistContainer = document.getElementById("watchlist");
@@ -16,6 +17,7 @@ document.getElementById("showAllBtn").addEventListener("click", showAllMovies);
 document.getElementById("surpriseBtn").addEventListener("click", surpriseMovie);
 genreSelect.addEventListener("change", filterMovies);
 typeFilter.addEventListener("change", filterMovies);
+yearFilter.addEventListener("change", filterMovies);
 searchInput.addEventListener("input", filterMovies);
 document.addEventListener("DOMContentLoaded", initializeApp);
 
@@ -39,6 +41,34 @@ function saveWatchlist() {
 
 function isMovieInWatchlist(movieTitle) {
   return watchlist.some(movie => movie.title === movieTitle);
+}
+
+function matchesYearFilter(movieYear, selectedYearFilter) {
+  if (selectedYearFilter === "all") {
+    return true;
+  }
+
+  if (selectedYearFilter === "before-2000") {
+    return movieYear < 2000;
+  }
+
+  if (selectedYearFilter === "2000s") {
+    return movieYear >= 2000 && movieYear <= 2009;
+  }
+
+  if (selectedYearFilter === "2010s") {
+    return movieYear >= 2010 && movieYear <= 2019;
+  }
+
+  if (selectedYearFilter === "2020s") {
+    return movieYear >= 2020 && movieYear <= 2029;
+  }
+
+  if (selectedYearFilter === "2026") {
+    return movieYear === 2026;
+  }
+
+  return true;
 }
 
 function renderWatchlist() {
@@ -145,6 +175,7 @@ function showAllMovies() {
 
   genreSelect.value = "all";
   typeFilter.value = "all";
+  yearFilter.value = "all";
   searchInput.value = "";
   surpriseBox.classList.add("hidden");
   showMovies(allMovies);
@@ -214,6 +245,7 @@ function showMovies(movies) {
 function getFilteredMovies() {
   const selectedGenre = genreSelect.value;
   const selectedType = typeFilter.value;
+  const selectedYearFilter = yearFilter.value;
   const searchQuery = searchInput.value.trim().toLowerCase();
 
   let filteredMovies = allMovies;
@@ -224,6 +256,12 @@ function getFilteredMovies() {
 
   if (selectedType !== "all") {
     filteredMovies = filteredMovies.filter(movie => movie.type === selectedType);
+  }
+
+  if (selectedYearFilter !== "all") {
+    filteredMovies = filteredMovies.filter(movie =>
+      matchesYearFilter(movie.year, selectedYearFilter)
+    );
   }
 
   if (searchQuery !== "") {
@@ -250,6 +288,7 @@ function filterMovies() {
   } else if (
     genreSelect.value === "all" &&
     typeFilter.value === "all" &&
+    yearFilter.value === "all" &&
     searchInput.value.trim() === ""
   ) {
     message.textContent = "Showing all titles.";
