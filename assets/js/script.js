@@ -5,9 +5,10 @@ const moviesContainer = document.getElementById("movies");
 const genreSelect = document.getElementById("genre");
 const surpriseBox = document.getElementById("surpriseBox");
 
-document.getElementById("loadBtn").addEventListener("click", loadMovies);
+document.getElementById("showAllBtn").addEventListener("click", showAllMovies);
 document.getElementById("surpriseBtn").addEventListener("click", surpriseMovie);
 genreSelect.addEventListener("change", filterMovies);
+document.addEventListener("DOMContentLoaded", loadMovies);
 
 async function loadMovies() {
   try {
@@ -23,11 +24,23 @@ async function loadMovies() {
 
     allMovies = await response.json();
     showMovies(allMovies);
-    message.textContent = "Movies loaded successfully!";
+    message.textContent = "Showing all movies!";
   } catch (error) {
     message.textContent = "There was a problem loading movies.";
     console.error(error);
   }
+}
+
+function showAllMovies() {
+  if (allMovies.length === 0) {
+    message.textContent = "Movies are still loading. Please try again.";
+    return;
+  }
+
+  genreSelect.value = "all";
+  surpriseBox.classList.add("hidden");
+  showMovies(allMovies);
+  message.textContent = "Showing all movies.";
 }
 
 function showMovies(movies) {
