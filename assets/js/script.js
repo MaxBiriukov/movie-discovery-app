@@ -159,8 +159,7 @@ async function loadMovies() {
     }
 
     allMovies = await response.json();
-    showMovies(allMovies);
-    message.textContent = "Showing all movies!";
+    filterMovies();
   } catch (error) {
     message.textContent = "There was a problem loading movies.";
     console.error(error);
@@ -177,9 +176,8 @@ function showAllMovies() {
   typeFilter.value = "all";
   yearFilter.value = "all";
   searchInput.value = "";
-  surpriseBox.classList.add("hidden");
-  showMovies(allMovies);
-  message.textContent = "Showing all movies.";
+
+  filterMovies();
 }
 
 function showMovies(movies) {
@@ -273,6 +271,28 @@ function getFilteredMovies() {
   return filteredMovies;
 }
 
+function updateResultsMessage(filteredMovies) {
+  const totalTitles = allMovies.length;
+
+  const hasActiveFilters =
+    genreSelect.value !== "all" ||
+    typeFilter.value !== "all" ||
+    yearFilter.value !== "all" ||
+    searchInput.value.trim() !== "";
+
+  if (filteredMovies.length === 0) {
+    message.textContent = "No titles found. Try another search, genre, type, or year.";
+    return;
+  }
+
+  if (!hasActiveFilters) {
+    message.textContent = `Showing all ${totalTitles} titles.`;
+    return;
+  }
+
+  message.textContent = `Showing ${filteredMovies.length} of ${totalTitles} titles.`;
+}
+
 function filterMovies() {
   if (allMovies.length === 0) {
     message.textContent = "Movies are still loading. Please try again.";
@@ -282,20 +302,7 @@ function filterMovies() {
   const filteredMovies = getFilteredMovies();
 
   showMovies(filteredMovies);
-
-  if (filteredMovies.length === 0) {
-    message.textContent = "No titles found. Try another search, genre, or type.";
-  } else if (
-    genreSelect.value === "all" &&
-    typeFilter.value === "all" &&
-    yearFilter.value === "all" &&
-    searchInput.value.trim() === ""
-  ) {
-    message.textContent = "Showing all titles.";
-  } else {
-    message.textContent = `Showing ${filteredMovies.length} matching title${filteredMovies.length === 1 ? "" : "s"}.`;
-  }
-
+  updateResultsMessage(filteredMovies);
   surpriseBox.classList.add("hidden");
 }
 
