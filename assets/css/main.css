@@ -180,3 +180,36 @@ button:hover {
 .hidden {
   display: none;
 }
+
+/* ===============================
+   8. Watchlist
+   =============================== */
+
+.watchlist-section {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  padding: 20px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-primary-border);
+  border-radius: 12px;
+}
+
+.watchlist-section h2 {
+  margin-top: 0;
+  color: var(--color-text);
+}
+
+.watchlist-description {
+  color: var(--color-muted);
+  margin-bottom: 16px;
+}
+
+.watchlist {
+  display: grid;
+  gap: 12px;
+}
+
+.watchlist-empty {
+  color: var(--color-muted);
+  font-style: italic;
+}
