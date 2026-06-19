@@ -114,6 +114,13 @@ button:hover {
   color: #ffffff;
 }
 
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 3px;
+}
+
 /* ===============================
    5. Status Message
    =============================== */
@@ -261,4 +268,64 @@ button:hover {
   background-color: var(--color-surface);
   border-color: var(--color-primary-border);
   color: var(--color-text);
+}
+
+/* ===============================
+   9. Responsive Design
+   =============================== */
+
+@media (max-width: 700px) {
+  body {
+    padding: 24px 14px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input,
+  select,
+  button {
+    width: 100%;
+  }
+
+  input {
+    min-width: 0;
+  }
+
+  .watchlist-section {
+    padding: 16px;
+  }
+
+  .watchlist-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .remove-watchlist-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  h1 {
+    font-size: 34px;
+  }
+
+  .movie-card {
+    padding: 16px;
+  }
+
+  .movie-card h3 {
+    font-size: 22px;
+  }
 }
