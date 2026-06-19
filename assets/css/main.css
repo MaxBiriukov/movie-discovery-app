@@ -163,6 +163,15 @@ button:hover {
   line-height: 1.4;
 }
 
+.card-actions {
+  margin-top: 16px;
+}
+
+.watchlist-button {
+  width: 100%;
+  border-color: var(--color-primary-border);
+}
+
 /* ===============================
    7. Surprise Box
    =============================== */

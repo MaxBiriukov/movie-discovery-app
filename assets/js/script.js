@@ -56,6 +56,28 @@ function renderWatchlist() {
   });
 }
 
+function addToWatchlist(movieTitle) {
+  const movieAlreadySaved = watchlist.some(movie => movie.title === movieTitle);
+
+  if (movieAlreadySaved) {
+    message.textContent = "This movie is already in your watchlist.";
+    return;
+  }
+
+  const movieToAdd = allMovies.find(movie => movie.title === movieTitle);
+
+  if (!movieToAdd) {
+    message.textContent = "Movie could not be added.";
+    return;
+  }
+
+  watchlist.push(movieToAdd);
+  saveWatchlist();
+  renderWatchlist();
+
+  message.textContent = `${movieToAdd.title} added to your watchlist.`;
+}
+
 async function loadMovies() {
   try {
     message.textContent = "Loading...";
@@ -106,9 +128,18 @@ function showMovies(movies) {
       <h3>${movie.title}</h3>
       <p class="genre">Genre: ${movie.genre}</p>
       <p>${movie.description}</p>
+      <div class="card-actions">
+        <button class="watchlist-button" type="button">Add to Watchlist</button>
+      </div>
     `;
 
-    moviesContainer.appendChild(card);
+    const watchlistButton = card.querySelector(".watchlist-button");
+
+    watchlistButton.addEventListener("click", () => {
+      addToWatchlist(movie.title);
+});
+
+moviesContainer.appendChild(card);
   });
 }
 
