@@ -7,6 +7,7 @@ const WATCHLIST_STORAGE_KEY = "movieDiscoveryWatchlist";
 const message = document.getElementById("message");
 const moviesContainer = document.getElementById("movies");
 const genreSelect = document.getElementById("genre");
+const typeFilter = document.getElementById("typeFilter");
 const surpriseBox = document.getElementById("surpriseBox");
 const searchInput = document.getElementById("searchInput");
 const watchlistContainer = document.getElementById("watchlist");
@@ -14,6 +15,7 @@ const watchlistContainer = document.getElementById("watchlist");
 document.getElementById("showAllBtn").addEventListener("click", showAllMovies);
 document.getElementById("surpriseBtn").addEventListener("click", surpriseMovie);
 genreSelect.addEventListener("change", filterMovies);
+typeFilter.addEventListener("change", filterMovies);
 searchInput.addEventListener("input", filterMovies);
 document.addEventListener("DOMContentLoaded", initializeApp);
 
@@ -142,6 +144,7 @@ function showAllMovies() {
   }
 
   genreSelect.value = "all";
+  typeFilter.value = "all";
   searchInput.value = "";
   surpriseBox.classList.add("hidden");
   showMovies(allMovies);
@@ -210,12 +213,17 @@ function showMovies(movies) {
 
 function getFilteredMovies() {
   const selectedGenre = genreSelect.value;
+  const selectedType = typeFilter.value;
   const searchQuery = searchInput.value.trim().toLowerCase();
 
   let filteredMovies = allMovies;
 
   if (selectedGenre !== "all") {
     filteredMovies = filteredMovies.filter(movie => movie.genre === selectedGenre);
+  }
+
+  if (selectedType !== "all") {
+    filteredMovies = filteredMovies.filter(movie => movie.type === selectedType);
   }
 
   if (searchQuery !== "") {
@@ -238,11 +246,15 @@ function filterMovies() {
   showMovies(filteredMovies);
 
   if (filteredMovies.length === 0) {
-    message.textContent = "No movies found. Try another search or genre.";
-  } else if (genreSelect.value === "all" && searchInput.value.trim() === "") {
-    message.textContent = "Showing all movies.";
+    message.textContent = "No titles found. Try another search, genre, or type.";
+  } else if (
+    genreSelect.value === "all" &&
+    typeFilter.value === "all" &&
+    searchInput.value.trim() === ""
+  ) {
+    message.textContent = "Showing all titles.";
   } else {
-    message.textContent = `Showing ${filteredMovies.length} matching movie${filteredMovies.length === 1 ? "" : "s"}.`;
+    message.textContent = `Showing ${filteredMovies.length} matching title${filteredMovies.length === 1 ? "" : "s"}.`;
   }
 
   surpriseBox.classList.add("hidden");
