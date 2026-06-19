@@ -4,10 +4,12 @@ const message = document.getElementById("message");
 const moviesContainer = document.getElementById("movies");
 const genreSelect = document.getElementById("genre");
 const surpriseBox = document.getElementById("surpriseBox");
+const searchInput = document.getElementById("searchInput");
 
 document.getElementById("showAllBtn").addEventListener("click", showAllMovies);
 document.getElementById("surpriseBtn").addEventListener("click", surpriseMovie);
 genreSelect.addEventListener("change", filterMovies);
+searchInput.addEventListener("input", filterMovies);
 document.addEventListener("DOMContentLoaded", loadMovies);
 
 async function loadMovies() {
@@ -38,6 +40,7 @@ function showAllMovies() {
   }
 
   genreSelect.value = "all";
+  searchInput.value = "";
   surpriseBox.classList.add("hidden");
   showMovies(allMovies);
   message.textContent = "Showing all movies.";
@@ -67,21 +70,37 @@ function showMovies(movies) {
 
 function filterMovies() {
   if (allMovies.length === 0) {
-    message.textContent = "Please load movies first.";
+    message.textContent = "Movies are still loading. Please try again.";
     return;
   }
 
   const selectedGenre = genreSelect.value;
+  const searchQuery = searchInput.value.trim().toLowerCase();
 
-  if (selectedGenre === "all") {
-    showMovies(allMovies);
-    message.textContent = "Showing all movies.";
-    return;
+  let filteredMovies = allMovies;
+
+  if (selectedGenre !== "all") {
+    filteredMovies = filteredMovies.filter(movie => movie.genre === selectedGenre);
   }
 
-  const filteredMovies = allMovies.filter(movie => movie.genre === selectedGenre);
+  if (searchQuery !== "") {
+    filteredMovies = filteredMovies.filter(movie =>
+      movie.title.toLowerCase().includes(searchQuery)
+    );
+  }
+
   showMovies(filteredMovies);
-  message.textContent = `Showing ${selectedGenre} movies.`;
+
+  if (filteredMovies.length === 0) {
+    message.textContent = "No movies found. Try another search or genre.";
+  } else if (selectedGenre === "all" && searchQuery === "") {
+    message.textContent = "Showing all movies.";
+  } else {
+    message.textContent = `Showing ${filteredMovies.length}
+     matching movie${filteredMovies.length === 1 ? "" : "s"}.`;
+  }
+
+  surpriseBox.classList.add("hidden");
 }
 
 function surpriseMovie() {
@@ -91,10 +110,17 @@ function surpriseMovie() {
   }
 
   const selectedGenre = genreSelect.value;
+  const searchQuery = searchInput.value.trim().toLowerCase();
+
   let movieList = allMovies;
 
   if (selectedGenre !== "all") {
     movieList = allMovies.filter(movie => movie.genre === selectedGenre);
+  }
+
+  if (searchQuery !== "") {
+  movieList = movieList.filter(movie =>
+    movie.title.toLowerCase().includes(searchQuery));
   }
 
   if (movieList.length === 0) {
