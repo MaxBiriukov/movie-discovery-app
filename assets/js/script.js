@@ -48,9 +48,18 @@ function renderWatchlist() {
     item.className = "watchlist-item";
 
     item.innerHTML = `
-      <span>${movie.title}</span>
-      <span>${movie.genre}</span>
+      <div class="watchlist-movie-info">
+        <strong>${movie.title}</strong>
+        <span>${movie.genre}</span>
+      </div>
+      <button class="remove-watchlist-button" type="button">Remove</button>
     `;
+
+    const removeButton = item.querySelector(".remove-watchlist-button");
+
+    removeButton.addEventListener("click", () => {
+      removeFromWatchlist(movie.title);
+    });
 
     watchlistContainer.appendChild(item);
   });
@@ -76,6 +85,15 @@ function addToWatchlist(movieTitle) {
   renderWatchlist();
 
   message.textContent = `${movieToAdd.title} added to your watchlist.`;
+}
+
+function removeFromWatchlist(movieTitle) {
+  watchlist = watchlist.filter(movie => movie.title !== movieTitle);
+
+  saveWatchlist();
+  renderWatchlist();
+
+  message.textContent = `${movieTitle} removed from your watchlist.`;
 }
 
 async function loadMovies() {
