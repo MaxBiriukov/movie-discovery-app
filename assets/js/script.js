@@ -35,6 +35,10 @@ function saveWatchlist() {
   localStorage.setItem(WATCHLIST_STORAGE_KEY, JSON.stringify(watchlist));
 }
 
+function isMovieInWatchlist(movieTitle) {
+  return watchlist.some(movie => movie.title === movieTitle);
+}
+
 function renderWatchlist() {
   watchlistContainer.innerHTML = "";
 
@@ -66,9 +70,7 @@ function renderWatchlist() {
 }
 
 function addToWatchlist(movieTitle) {
-  const movieAlreadySaved = watchlist.some(movie => movie.title === movieTitle);
-
-  if (movieAlreadySaved) {
+  if (isMovieInWatchlist(movieTitle)) {
     message.textContent = "This movie is already in your watchlist.";
     return;
   }
@@ -83,6 +85,7 @@ function addToWatchlist(movieTitle) {
   watchlist.push(movieToAdd);
   saveWatchlist();
   renderWatchlist();
+  filterMovies();
 
   message.textContent = `${movieToAdd.title} added to your watchlist.`;
 }
@@ -92,6 +95,7 @@ function removeFromWatchlist(movieTitle) {
 
   saveWatchlist();
   renderWatchlist();
+  filterMovies();
 
   message.textContent = `${movieTitle} removed from your watchlist.`;
 }
@@ -142,16 +146,26 @@ function showMovies(movies) {
     const card = document.createElement("div");
     card.className = "movie-card";
 
+    const isSaved = isMovieInWatchlist(movie.title);
+
     card.innerHTML = `
       <h3>${movie.title}</h3>
       <p class="genre">Genre: ${movie.genre}</p>
       <p>${movie.description}</p>
       <div class="card-actions">
-        <button class="watchlist-button" type="button">Add to Watchlist</button>
+        <button class="watchlist-button" type="button" ${isSaved ? "disabled" : ""}>
+          ${isSaved ? "Saved" : "Add to Watchlist"}
+        </button>
       </div>
     `;
 
     const watchlistButton = card.querySelector(".watchlist-button");
+
+    if (!isSaved) {
+      watchlistButton.addEventListener("click", () => {
+        addToWatchlist(movie.title);
+      });
+    }
 
     watchlistButton.addEventListener("click", () => {
       addToWatchlist(movie.title);

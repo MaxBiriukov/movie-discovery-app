@@ -251,3 +251,14 @@ button:hover {
   font-size: 14px;
   border-color: var(--color-primary-border);
 }
+
+.watchlist-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.watchlist-button:disabled:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary-border);
+  color: var(--color-text);
+}
