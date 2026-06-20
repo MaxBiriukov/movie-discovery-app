@@ -42,11 +42,74 @@
     "description": "An experienced pilot trains a new generation for a dangerous mission."
   },
   {
+    "title": "Mission: Impossible - Fallout",
+    "genre": "Action",
+    "year": 2018,
+    "type": "Movie",
+    "description": "A secret agent races against time after a dangerous mission goes wrong."
+  },
+  {
+    "title": "Die Hard",
+    "genre": "Action",
+    "year": 1988,
+    "type": "Movie",
+    "description": "A police officer fights criminals inside a high-rise building on Christmas Eve."
+  },
+  {
+    "title": "The Bourne Ultimatum",
+    "genre": "Action",
+    "year": 2007,
+    "type": "Movie",
+    "description": "A former assassin searches for the truth while being hunted across the world."
+  },
+  {
+    "title": "Casino Royale",
+    "genre": "Action",
+    "year": 2006,
+    "type": "Movie",
+    "description": "A newly promoted spy enters a high-stakes poker game against a dangerous financier."
+  },
+  {
+    "title": "The Raid",
+    "genre": "Action",
+    "year": 2011,
+    "type": "Movie",
+    "description": "A police team becomes trapped inside a building controlled by a violent crime lord."
+  },
+  {
+    "title": "Terminator 2: Judgment Day",
+    "genre": "Action",
+    "year": 1991,
+    "type": "Movie",
+    "description": "A reprogrammed machine protects a child whose future could change the world."
+  },
+  {
+    "title": "Raiders of the Lost Ark",
+    "genre": "Action",
+    "year": 1981,
+    "type": "Movie",
+    "description": "An adventurous archaeologist races to find a legendary artifact before dangerous rivals."
+  },
+  {
+    "title": "Black Panther",
+    "genre": "Action",
+    "year": 2018,
+    "type": "Movie",
+    "description": "A new king protects his nation while facing a challenger with a personal claim."
+  },
+  {
+    "title": "The Batman",
+    "genre": "Action",
+    "year": 2022,
+    "type": "Movie",
+    "description": "A young vigilante investigates a series of crimes tied to corruption in Gotham."
+  },
+  {
     "title": "Spider-Man: Brand New Day",
     "genre": "Action",
     "year": 2026,
     "type": "Movie",
-    "description": "A new Spider-Man story following Peter Parker as he faces fresh threats and responsibilities."
+    "description": "Peter Parker faces new threats while trying to balance responsibility and ordinary life."
   },
   {
     "title": "Avengers: Doomsday",
@@ -63,11 +126,53 @@
     "description": "A space adventure following a lone warrior and his young companion."
   },
   {
-    "title": "Mission: Impossible - Fallout",
+    "title": "Supergirl",
     "genre": "Action",
-    "year": 2018,
+    "year": 2026,
     "type": "Movie",
-    "description": "A secret agent races against time after a dangerous mission goes wrong."
+    "description": "A powerful young hero faces danger while discovering her place in the universe."
+  },
+  {
+    "title": "Masters of the Universe",
+    "genre": "Action",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A fantasy action adventure centered on a heroic warrior and a battle for power."
+  },
+  {
+    "title": "The Odyssey",
+    "genre": "Action",
+    "year": 2026,
+    "type": "Movie",
+    "description": "A legendary warrior struggles through a dangerous journey home after war."
+  },
+  {
+    "title": "Kill Bill: Vol. 1",
+    "genre": "Action",
+    "year": 2003,
+    "type": "Movie",
+    "description": "A betrayed fighter begins a violent mission of revenge against her former allies."
+  },
+  {
+    "title": "The Equalizer",
+    "genre": "Action",
+    "year": 2014,
+    "type": "Movie",
+    "description": "A quiet man with a dangerous past helps people targeted by criminals."
+  },
+  {
+    "title": "Bullet Train",
+    "genre": "Action",
+    "year": 2022,
+    "type": "Movie",
+    "description": "Assassins with competing goals collide aboard a fast-moving train."
+  },
+  {
+    "title": "Furiosa: A Mad Max Saga",
+    "genre": "Action",
+    "year": 2024,
+    "type": "Movie",
+    "description": "A young survivor fights through a brutal wasteland while searching for a way home."
   },
   {
     "title": "Superbad",
@@ -91,7 +196,7 @@
     "description": "A fashion-world sequel following powerful personalities, ambition, and workplace pressure."
   },
   {
-    "title": "Scary Movie",
+    "title": "Scary Movie 6",
     "genre": "Comedy",
     "year": 2026,
     "type": "Movie",
@@ -109,7 +214,7 @@
     "genre": "Comedy",
     "year": 2014,
     "type": "Movie",
-    "description": "A hotel concierge and his young lobby boy become involved in a strange criminal case."
+    "description": "A hotel concierge and his lobby boy become involved in a strange criminal case."
   },
   {
     "title": "Home Alone",
@@ -138,6 +243,111 @@
     "year": 1985,
     "type": "Movie",
     "description": "A teenager travels through time and accidentally changes his parents' future."
+  },
+  {
+    "title": "Groundhog Day",
+    "genre": "Comedy",
+    "year": 1993,
+    "type": "Movie",
+    "description": "A cynical weatherman repeats the same day until he starts changing himself."
+  },
+  {
+    "title": "Mean Girls",
+    "genre": "Comedy",
+    "year": 2004,
+    "type": "Movie",
+    "description": "A new student enters a popular clique and learns how messy social status can become."
+  },
+  {
+    "title": "Ferris Bueller's Day Off",
+    "genre": "Comedy",
+    "year": 1986,
+    "type": "Movie",
+    "description": "A confident teenager skips school for an unforgettable day in the city."
+  },
+  {
+    "title": "Bridesmaids",
+    "genre": "Comedy",
+    "year": 2011,
+    "type": "Movie",
+    "description": "A woman struggles with friendship, jealousy, and chaos before a wedding."
+  },
+  {
+    "title": "The Office",
+    "genre": "Comedy",
+    "year": 2005,
+    "type": "Series",
+    "description": "Employees at a paper company deal with awkward leadership and everyday workplace comedy."
+  },
+  {
+    "title": "Friends",
+    "genre": "Comedy",
+    "year": 1994,
+    "type": "Series",
+    "description": "A group of friends navigate relationships, work, and adulthood in New York City."
+  },
+  {
+    "title": "Brooklyn Nine-Nine",
+    "genre": "Comedy",
+    "year": 2013,
+    "type": "Series",
+    "description": "Detectives solve cases while dealing with office friendships and absurd situations."
+  },
+  {
+    "title": "Modern Family",
+    "genre": "Comedy",
+    "year": 2009,
+    "type": "Series",
+    "description": "Three connected families handle parenting, relationships, and daily life in different ways."
+  },
+  {
+    "title": "Ted Lasso",
+    "genre": "Comedy",
+    "year": 2020,
+    "type": "Series",
+    "description": "An optimistic coach tries to lead a soccer team while changing the people around him."
+  },
+  {
+    "title": "Parks and Recreation",
+    "genre": "Comedy",
+    "year": 2009,
+    "type": "Series",
+    "description": "Public workers in a small town chase ambitious goals with unusual enthusiasm."
+  },
+  {
+    "title": "Paddington 2",
+    "genre": "Comedy",
+    "year": 2017,
+    "type": "Movie",
+    "description": "A kind bear is wrongly accused and must rely on friends to clear his name."
+  },
+  {
+    "title": "Barbie",
+    "genre": "Comedy",
+    "year": 2023,
+    "type": "Movie",
+    "description": "A famous doll leaves her perfect world and confronts questions about identity and change."
+  },
+  {
+    "title": "Deadpool",
+    "genre": "Comedy",
+    "year": 2016,
+    "type": "Movie",
+    "description": "A sarcastic antihero uses humor and violence while hunting the man who changed his life."
+  },
+  {
+    "title": "The Nice Guys",
+    "genre": "Comedy",
+    "year": 2016,
+    "type": "Movie",
+    "description": "Two mismatched investigators stumble through a dangerous case in 1970s Los Angeles."
+  },
+  {
+    "title": "Scott Pilgrim vs. the World",
+    "genre": "Comedy",
+    "year": 2010,
+    "type": "Movie",
+    "description": "A young musician must battle his new girlfriend's powerful exes."
   },
   {
     "title": "The Conjuring",
@@ -210,6 +420,111 @@
     "description": "A spaceship crew encounters a deadly creature after answering a mysterious signal."
   },
   {
+    "title": "Halloween",
+    "genre": "Horror",
+    "year": 1978,
+    "type": "Movie",
+    "description": "A masked killer returns to a quiet town and stalks unsuspecting teenagers."
+  },
+  {
+    "title": "The Exorcist",
+    "genre": "Horror",
+    "year": 1973,
+    "type": "Movie",
+    "description": "A mother seeks help when her daughter becomes the center of terrifying events."
+  },
+  {
+    "title": "Nope",
+    "genre": "Horror",
+    "year": 2022,
+    "type": "Movie",
+    "description": "Two siblings investigate a mysterious presence near their family ranch."
+  },
+  {
+    "title": "Midsommar",
+    "genre": "Horror",
+    "year": 2019,
+    "type": "Movie",
+    "description": "A group of visitors joins a remote festival that becomes increasingly disturbing."
+  },
+  {
+    "title": "The Babadook",
+    "genre": "Horror",
+    "year": 2014,
+    "type": "Movie",
+    "description": "A mother and child are haunted by a terrifying figure from a strange book."
+  },
+  {
+    "title": "Saw",
+    "genre": "Horror",
+    "year": 2004,
+    "type": "Movie",
+    "description": "Victims are trapped in brutal games designed to test their will to survive."
+  },
+  {
+    "title": "The Ring",
+    "genre": "Horror",
+    "year": 2002,
+    "type": "Movie",
+    "description": "A journalist investigates a cursed videotape linked to mysterious deaths."
+  },
+  {
+    "title": "Insidious",
+    "genre": "Horror",
+    "year": 2010,
+    "type": "Movie",
+    "description": "A family faces supernatural danger after their child falls into a strange condition."
+  },
+  {
+    "title": "Talk to Me",
+    "genre": "Horror",
+    "year": 2022,
+    "type": "Movie",
+    "description": "Friends experiment with a supernatural object and open the door to something dangerous."
+  },
+  {
+    "title": "The Haunting of Hill House",
+    "genre": "Horror",
+    "year": 2018,
+    "type": "Series",
+    "description": "A family is haunted by memories and events connected to a terrifying old house."
+  },
+  {
+    "title": "Us",
+    "genre": "Horror",
+    "year": 2019,
+    "type": "Movie",
+    "description": "A family's vacation turns violent when they are confronted by terrifying doubles."
+  },
+  {
+    "title": "A Nightmare on Elm Street",
+    "genre": "Horror",
+    "year": 1984,
+    "type": "Movie",
+    "description": "Teenagers are attacked in their dreams by a killer they cannot easily escape."
+  },
+  {
+    "title": "The Thing",
+    "genre": "Horror",
+    "year": 1982,
+    "type": "Movie",
+    "description": "Researchers in Antarctica face a shape-shifting creature that can imitate anyone."
+  },
+  {
+    "title": "Chucky",
+    "genre": "Horror",
+    "year": 2021,
+    "type": "Series",
+    "description": "A possessed doll brings violence and chaos into the lives of teenagers."
+  },
+  {
+    "title": "The Last of Us",
+    "genre": "Horror",
+    "year": 2023,
+    "type": "Series",
+    "description": "Survivors travel across a ruined world shaped by infection and loss."
+  },
+  {
     "title": "Interstellar",
     "genre": "Drama",
     "year": 2014,
@@ -278,6 +593,111 @@
     "year": 2019,
     "type": "Movie",
     "description": "A poor family becomes involved with a wealthy household in a tense social thriller."
+  },
+  {
+    "title": "Titanic",
+    "genre": "Drama",
+    "year": 1997,
+    "type": "Movie",
+    "description": "Two passengers from different worlds fall in love aboard a doomed ocean liner."
+  },
+  {
+    "title": "The Green Mile",
+    "genre": "Drama",
+    "year": 1999,
+    "type": "Movie",
+    "description": "A prison guard witnesses unusual events around a condemned man with a mysterious gift."
+  },
+  {
+    "title": "Fight Club",
+    "genre": "Drama",
+    "year": 1999,
+    "type": "Movie",
+    "description": "A dissatisfied man becomes involved in an underground movement that grows out of control."
+  },
+  {
+    "title": "Good Will Hunting",
+    "genre": "Drama",
+    "year": 1997,
+    "type": "Movie",
+    "description": "A gifted young man confronts his past while being pushed toward a better future."
+  },
+  {
+    "title": "The Prestige",
+    "genre": "Drama",
+    "year": 2006,
+    "type": "Movie",
+    "description": "Two rival magicians become obsessed with competition, secrets, and sacrifice."
+  },
+  {
+    "title": "The Crown",
+    "genre": "Drama",
+    "year": 2016,
+    "type": "Series",
+    "description": "A royal family faces political pressure, public duty, and personal conflict."
+  },
+  {
+    "title": "The Bear",
+    "genre": "Drama",
+    "year": 2022,
+    "type": "Series",
+    "description": "A chef returns home to run a family restaurant under pressure."
+  },
+  {
+    "title": "Succession",
+    "genre": "Drama",
+    "year": 2018,
+    "type": "Series",
+    "description": "Members of a powerful media family compete for control and approval."
+  },
+  {
+    "title": "The Queen's Gambit",
+    "genre": "Drama",
+    "year": 2020,
+    "type": "Series",
+    "description": "A chess prodigy rises through competition while facing personal struggles."
+  },
+  {
+    "title": "Chernobyl",
+    "genre": "Drama",
+    "year": 2019,
+    "type": "Series",
+    "description": "A nuclear disaster exposes human error, sacrifice, and political denial."
+  },
+  {
+    "title": "La La Land",
+    "genre": "Drama",
+    "year": 2016,
+    "type": "Movie",
+    "description": "An actress and a musician fall in love while chasing difficult dreams in Los Angeles."
+  },
+  {
+    "title": "A Star Is Born",
+    "genre": "Drama",
+    "year": 2018,
+    "type": "Movie",
+    "description": "A musician helps a new singer rise while struggling with his own decline."
+  },
+  {
+    "title": "The Truman Show",
+    "genre": "Drama",
+    "year": 1998,
+    "type": "Movie",
+    "description": "A man slowly realizes his entire life may be part of a constructed reality."
+  },
+  {
+    "title": "The Big Short",
+    "genre": "Drama",
+    "year": 2015,
+    "type": "Movie",
+    "description": "Investors notice dangerous financial patterns before a major economic collapse."
+  },
+  {
+    "title": "Manchester by the Sea",
+    "genre": "Drama",
+    "year": 2016,
+    "type": "Movie",
+    "description": "A man returns to his hometown and faces grief, family, and responsibility."
   },
   {
     "title": "Power",
@@ -350,6 +770,111 @@
     "description": "A crime family builds power in post-war Birmingham through ambition and violence."
   },
   {
+    "title": "The Sopranos",
+    "genre": "Crime",
+    "year": 1999,
+    "type": "Series",
+    "description": "A mob boss tries to manage criminal power, family pressure, and personal anxiety."
+  },
+  {
+    "title": "Narcos",
+    "genre": "Crime",
+    "year": 2015,
+    "type": "Series",
+    "description": "Investigators and criminals collide during the rise of powerful drug cartels."
+  },
+  {
+    "title": "Fargo",
+    "genre": "Crime",
+    "year": 2014,
+    "type": "Series",
+    "description": "Ordinary people become involved in strange crimes across darkly comic stories."
+  },
+  {
+    "title": "True Detective",
+    "genre": "Crime",
+    "year": 2014,
+    "type": "Series",
+    "description": "Detectives investigate disturbing cases while their personal lives unravel."
+  },
+  {
+    "title": "Mindhunter",
+    "genre": "Crime",
+    "year": 2017,
+    "type": "Series",
+    "description": "FBI agents study serial killers to understand patterns of violent crime."
+  },
+  {
+    "title": "Se7en",
+    "genre": "Crime",
+    "year": 1995,
+    "type": "Movie",
+    "description": "Two detectives hunt a serial killer whose crimes follow a disturbing pattern."
+  },
+  {
+    "title": "Zodiac",
+    "genre": "Crime",
+    "year": 2007,
+    "type": "Movie",
+    "description": "Journalists and investigators become obsessed with identifying an elusive killer."
+  },
+  {
+    "title": "Prisoners",
+    "genre": "Crime",
+    "year": 2013,
+    "type": "Movie",
+    "description": "A desperate father and a detective search for missing children under intense pressure."
+  },
+  {
+    "title": "No Country for Old Men",
+    "genre": "Crime",
+    "year": 2007,
+    "type": "Movie",
+    "description": "A violent chain of events begins after a man finds money at a crime scene."
+  },
+  {
+    "title": "The Irishman",
+    "genre": "Crime",
+    "year": 2019,
+    "type": "Movie",
+    "description": "An aging hitman reflects on loyalty, crime, and the cost of his choices."
+  },
+  {
+    "title": "Reservoir Dogs",
+    "genre": "Crime",
+    "year": 1992,
+    "type": "Movie",
+    "description": "A failed robbery leaves criminals suspicious of each other."
+  },
+  {
+    "title": "Scarface",
+    "genre": "Crime",
+    "year": 1983,
+    "type": "Movie",
+    "description": "An ambitious criminal rises through the drug trade and loses control of his empire."
+  },
+  {
+    "title": "City of God",
+    "genre": "Crime",
+    "year": 2002,
+    "type": "Movie",
+    "description": "Young people grow up around violence and crime in a Brazilian neighborhood."
+  },
+  {
+    "title": "Money Heist",
+    "genre": "Crime",
+    "year": 2017,
+    "type": "Series",
+    "description": "A criminal mastermind leads a team through an ambitious robbery plan."
+  },
+  {
+    "title": "Ozark",
+    "genre": "Crime",
+    "year": 2017,
+    "type": "Series",
+    "description": "A financial adviser moves his family into danger while laundering money for criminals."
+  },
+  {
     "title": "The Matrix",
     "genre": "Sci-Fi",
     "year": 1999,
@@ -418,5 +943,110 @@
     "year": 2011,
     "type": "Series",
     "description": "An anthology series exploring technology, society, and unsettling possible futures."
+  },
+  {
+    "title": "Star Wars: A New Hope",
+    "genre": "Sci-Fi",
+    "year": 1977,
+    "type": "Movie",
+    "description": "A young hero joins a rebellion against a powerful empire in space."
+  },
+  {
+    "title": "The Empire Strikes Back",
+    "genre": "Sci-Fi",
+    "year": 1980,
+    "type": "Movie",
+    "description": "Rebels face defeat while a young hero trains and discovers a shocking truth."
+  },
+  {
+    "title": "Jurassic Park",
+    "genre": "Sci-Fi",
+    "year": 1993,
+    "type": "Movie",
+    "description": "Scientists and visitors struggle to survive after cloned dinosaurs escape control."
+  },
+  {
+    "title": "E.T. the Extra-Terrestrial",
+    "genre": "Sci-Fi",
+    "year": 1982,
+    "type": "Movie",
+    "description": "A lonely boy befriends a stranded alien and tries to help him return home."
+  },
+  {
+    "title": "Ex Machina",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "type": "Movie",
+    "description": "A programmer evaluates an advanced artificial intelligence with unsettling results."
+  },
+  {
+    "title": "Her",
+    "genre": "Sci-Fi",
+    "year": 2013,
+    "type": "Movie",
+    "description": "A lonely man forms a deep relationship with an intelligent operating system."
+  },
+  {
+    "title": "2001: A Space Odyssey",
+    "genre": "Sci-Fi",
+    "year": 1968,
+    "type": "Movie",
+    "description": "Humanity encounters mystery, evolution, and artificial intelligence during a space mission."
+  },
+  {
+    "title": "Minority Report",
+    "genre": "Sci-Fi",
+    "year": 2002,
+    "type": "Movie",
+    "description": "A future police officer is accused of a crime predicted before it happens."
+  },
+  {
+    "title": "WALL-E",
+    "genre": "Sci-Fi",
+    "year": 2008,
+    "type": "Movie",
+    "description": "A small robot left on Earth discovers love and a path toward restoring humanity."
+  },
+  {
+    "title": "Andor",
+    "genre": "Sci-Fi",
+    "year": 2022,
+    "type": "Series",
+    "description": "A future rebel becomes involved in resistance against an oppressive empire."
+  },
+  {
+    "title": "Westworld",
+    "genre": "Sci-Fi",
+    "year": 2016,
+    "type": "Series",
+    "description": "A futuristic park forces humans and artificial beings to question control and identity."
+  },
+  {
+    "title": "Severance",
+    "genre": "Sci-Fi",
+    "year": 2022,
+    "type": "Series",
+    "description": "Workers discover the disturbing cost of separating office memories from personal lives."
+  },
+  {
+    "title": "Foundation",
+    "genre": "Sci-Fi",
+    "year": 2021,
+    "type": "Series",
+    "description": "A group works to preserve knowledge as a massive empire begins to collapse."
+  },
+  {
+    "title": "Silo",
+    "genre": "Sci-Fi",
+    "year": 2023,
+    "type": "Series",
+    "description": "People living underground question the rules and secrets of their controlled society."
+  },
+  {
+    "title": "The Expanse",
+    "genre": "Sci-Fi",
+    "year": 2015,
+    "type": "Series",
+    "description": "Political tension and mystery spread across a colonized solar system."
   }
 ]
