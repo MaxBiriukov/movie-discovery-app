@@ -4,6 +4,10 @@ A responsive movie discovery app built with HTML, CSS, and vanilla JavaScript.
 
 The app loads a local JSON library of 150 movie and series titles. Users can search, filter, sort, get random recommendations, and save titles to a watchlist that stays available after refreshing the page.
 
+## Live Demo
+
+https://maxbiriukov.github.io/movie-discovery-app/
+
 ## Features
 
 * Browse 150 movie and series titles
@@ -16,7 +20,8 @@ The app loads a local JSON library of 150 movie and series titles. Users can sea
 * Save titles to a watchlist
 * Remove titles from the watchlist
 * Keep the watchlist saved with localStorage
-* Show library statistics
+* Show saved states for titles already in the watchlist
+* Display basic library statistics
 * Responsive layout for desktop and mobile
 
 ## Technologies Used
@@ -27,6 +32,7 @@ The app loads a local JSON library of 150 movie and series titles. Users can sea
 * JSON
 * localStorage
 * Git / GitHub
+* GitHub Pages
 
 ## Project Structure
 
@@ -49,7 +55,7 @@ movie-discovery-app/
 
 The app loads title data from `movies.json` using `fetch()`.
 
-After the data is loaded, JavaScript stores it in an array and renders the cards dynamically. Search, filters, sorting, and random recommendations all work from the same loaded data.
+After the data is loaded, JavaScript stores it in an array and renders the cards dynamically. Search, filters, sorting, and random recommendations all use the same loaded data.
 
 The watchlist uses `localStorage`, so saved titles stay in the browser after a page refresh.
 
@@ -62,4 +68,3 @@ Movie and series titles are used as sample data. Some future release titles are 
 ## Author
 
 Maksim Biriukov
-Computer Programming student at George Brown Polytechnic
