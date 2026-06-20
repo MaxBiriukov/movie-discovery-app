@@ -1,16 +1,23 @@
 # Movie Discovery App
 
-A responsive movie discovery app that lets users filter movies by genre and get a random recommendation.
+A responsive movie discovery app built with HTML, CSS, and vanilla JavaScript.
 
-This project was rebuilt from a college JavaScript exercise into a cleaner portfolio project with organized files, structured data, and a more polished interface.
+The app loads a local JSON library of 150 movie and series titles. Users can search, filter, sort, get random recommendations, and save titles to a watchlist that stays available after refreshing the page.
 
 ## Features
 
-* Load movie data from a local JSON file
-* Filter movies by genre
-* Get a random movie recommendation
-* Display movie cards dynamically with JavaScript
-* Responsive grid layout for different screen sizes
+* Browse 150 movie and series titles
+* Search titles by name
+* Filter by genre
+* Filter by Movie or Series
+* Filter by release period
+* Sort by newest, oldest, A-Z, or Z-A
+* Get a random recommendation based on the current filters
+* Save titles to a watchlist
+* Remove titles from the watchlist
+* Keep the watchlist saved with localStorage
+* Show library statistics
+* Responsive layout for desktop and mobile
 
 ## Technologies Used
 
@@ -18,9 +25,8 @@ This project was rebuilt from a college JavaScript exercise into a cleaner portf
 * CSS
 * JavaScript
 * JSON
+* localStorage
 * Git / GitHub
-* Visual Studio Code
-* Live Server
 
 ## Project Structure
 
@@ -36,25 +42,24 @@ movie-discovery-app/
     data/
       movies.json
     img/
+      favicon.ico
 ```
 
-## How to Run
+## How It Works
 
-1. Download or clone the repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` with Live Server.
+The app loads title data from `movies.json` using `fetch()`.
 
-## Project Status
+After the data is loaded, JavaScript stores it in an array and renders the cards dynamically. Search, filters, sorting, and random recommendations all work from the same loaded data.
 
-The initial project cleanup is complete.
+The watchlist uses `localStorage`, so saved titles stay in the browser after a page refresh.
 
-The next improvements will focus on JavaScript functionality, code organization, responsive design polish, and adding more interactive features.
+## Notes
 
-## Planned Improvements
+This is a portfolio project made to practice JavaScript, DOM rendering, filtering, sorting, and localStorage.
 
-* Automatically load movies when the page opens
-* Add search by movie title
-* Add a watchlist feature using localStorage
-* Improve empty and error states
-* Refine the visual design and responsive layout
-* Add screenshots before publishing
+Movie and series titles are used as sample data. Some future release titles are included only as demo data and may change in real release schedules.
+
+## Author
+
+Maksim Biriukov
+Computer Programming student at George Brown Polytechnic
