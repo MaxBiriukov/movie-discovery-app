@@ -66,6 +66,24 @@ h1 {
   font-size: 18px;
 }
 
+.library-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.library-stat {
+  padding: 8px 14px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-primary-border);
+  border-radius: 999px;
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 700;
+}
+
 /* ===============================
    4. Controls
    =============================== */

@@ -6,6 +6,7 @@ const WATCHLIST_STORAGE_KEY = "movieDiscoveryWatchlist";
 
 const message = document.getElementById("message");
 const moviesContainer = document.getElementById("movies");
+const libraryStats = document.getElementById("libraryStats");
 const genreSelect = document.getElementById("genre");
 const typeFilter = document.getElementById("typeFilter");
 const yearFilter = document.getElementById("yearFilter");
@@ -161,11 +162,34 @@ async function loadMovies() {
     }
 
     allMovies = await response.json();
+    renderLibraryStats();
     filterMovies();
   } catch (error) {
     message.textContent = "There was a problem loading movies.";
     console.error(error);
   }
+}
+
+function renderLibraryStats() {
+  libraryStats.innerHTML = "";
+
+  const totalTitles = allMovies.length;
+  const genreCount = new Set(allMovies.map(movie => movie.genre)).size;
+  const newReleaseCount = allMovies.filter(movie => movie.year === 2026).length;
+
+  const stats = [
+    `${totalTitles} Titles`,
+    `${genreCount} Genres`,
+    `${newReleaseCount} New in 2026`
+  ];
+
+  stats.forEach(statText => {
+    const stat = document.createElement("span");
+    stat.className = "library-stat";
+    stat.textContent = statText;
+
+    libraryStats.appendChild(stat);
+  });
 }
 
 function showAllMovies() {
