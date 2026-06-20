@@ -11,6 +11,7 @@ const typeFilter = document.getElementById("typeFilter");
 const yearFilter = document.getElementById("yearFilter");
 const surpriseBox = document.getElementById("surpriseBox");
 const searchInput = document.getElementById("searchInput");
+const sortFilter = document.getElementById("sortFilter");
 const watchlistContainer = document.getElementById("watchlist");
 
 document.getElementById("showAllBtn").addEventListener("click", showAllMovies);
@@ -20,6 +21,7 @@ typeFilter.addEventListener("change", filterMovies);
 yearFilter.addEventListener("change", filterMovies);
 searchInput.addEventListener("input", filterMovies);
 document.addEventListener("DOMContentLoaded", initializeApp);
+sortFilter.addEventListener("change", filterMovies);
 
 function initializeApp() {
   loadWatchlist();
@@ -175,6 +177,7 @@ function showAllMovies() {
   genreSelect.value = "all";
   typeFilter.value = "all";
   yearFilter.value = "all";
+  sortFilter.value = "default";
   searchInput.value = "";
 
   filterMovies();
@@ -240,6 +243,29 @@ function showMovies(movies) {
   });
 }
 
+function sortMovies(movies) {
+  const selectedSort = sortFilter.value;
+  const sortedMovies = [...movies];
+
+  if (selectedSort === "newest") {
+    sortedMovies.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
+  }
+
+  if (selectedSort === "oldest") {
+    sortedMovies.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+  }
+
+  if (selectedSort === "title-asc") {
+    sortedMovies.sort((a, b) => a.title.localeCompare(b.title));
+  }
+
+  if (selectedSort === "title-desc") {
+    sortedMovies.sort((a, b) => b.title.localeCompare(a.title));
+  }
+
+  return sortedMovies;
+}
+
 function getFilteredMovies() {
   const selectedGenre = genreSelect.value;
   const selectedType = typeFilter.value;
@@ -268,7 +294,7 @@ function getFilteredMovies() {
     );
   }
 
-  return filteredMovies;
+  return sortMovies(filteredMovies);
 }
 
 function updateResultsMessage(filteredMovies) {
