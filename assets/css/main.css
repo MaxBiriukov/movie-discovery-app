@@ -156,10 +156,15 @@ button:focus-visible {
 }
 
 .movie-card h3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
   margin-top: 0;
   margin-bottom: 10px;
   color: var(--color-text);
   font-size: 24px;
+  line-height: 1.15;
 }
 
 .genre-badge {
@@ -211,6 +216,7 @@ button:focus-visible {
 }
 
 .movie-meta {
+  min-height: 22px;
   margin: 0 0 12px;
   color: var(--color-muted);
   font-size: 15px;
