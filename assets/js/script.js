@@ -183,6 +183,10 @@ function showAllMovies() {
   filterMovies();
 }
 
+function getGenreClass(genre) {
+  return `genre-${genre.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+}
+
 function showMovies(movies) {
   moviesContainer.innerHTML = "";
 
@@ -206,9 +210,9 @@ function showMovies(movies) {
     metadata.className = "movie-meta";
     metadata.textContent = `${movie.year} • ${movie.type}`;
 
-    const genre = document.createElement("p");
-    genre.className = "genre";
-    genre.textContent = `Genre: ${movie.genre}`;
+    const genre = document.createElement("span");
+    genre.className = `genre-badge ${getGenreClass(movie.genre)}`;
+    genre.textContent = movie.genre;
 
     const description = document.createElement("p");
     description.textContent = movie.description;
